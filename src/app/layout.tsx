@@ -16,9 +16,6 @@ export const metadata: Metadata = {
   title: "ДОМЪ — интерьеры, монументальное искусство и мебель в Москве",
   description:
     "Архитектурно-монументальная мастерская Юрия Козловского в Москве. Жилые интерьеры, росписи и авторская мебель. Портфолио и контакты.",
-  icons: {
-    icon: { url: "/assets/brand/dom-mark.png", type: "image/png" },
-  },
   openGraph: {
     type: "website",
     siteName: "ДОМЪ",
